@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Alan
 - 👨‍🎓 I'm college student
-- 📫 You can reach me at alanperdana08@gmail.com
+- 📫 You can reach me at luthfeealan17@gmail.com
 
 <!---
 Alan-00280/Alan-00280 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
